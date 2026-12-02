@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-02T13:30:00+08:00",
+  "expires_at": "2026-08-20T13:30:00+08:00",
+  "endpoints": [
+    {
+      "origin": "https://api1.341273.xyz",
+      "enabled": true
+    },
+    {
+      "origin": "https://api2.527160.xyz",
+      "enabled": true
+    },
+    {
+      "origin": "https://api3.527194.xyz",
+      "enabled": true
+    },
+    {
+      "origin": "https://api4.527244.xyz",
+      "enabled": true
+    },
+    {
+      "origin": "https://api5.527247.xyz",
+      "enabled": true
+    }
+  ]
+}
